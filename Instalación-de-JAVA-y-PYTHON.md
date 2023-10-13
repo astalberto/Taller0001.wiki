@@ -51,9 +51,6 @@ Llegado a este punto tendremos al computador listo para programar en **JAVA**.
 ***
 
 ## Instalación de Lenguaje Python
-
-***
-
 ### Instalación de Python
 
 ***
