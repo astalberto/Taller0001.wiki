@@ -52,7 +52,55 @@ Llegado a este punto tendremos al computador listo para programar en **JAVA**.
 
 ## Instalación de Lenguaje Python
 ### Instalación de Python
+Para poder programar en el lenguaje de Python primero necesitamos instalarlo, para esto seguiremos los siguientes pasos
+1. Buscamos **Python** en nuestro navegador de preferencia y abrimos el primer link (O utilizamos la siguiente URL: https://www.python.org) 
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/d2fbacd0-8310-43d3-8f3e-de64f1e214cc)
+<br> 2.A Ponemos el mouse en **Download** y Buscamos nuestro sistema operativo y le damos clic. En mi caso voy a instalar en Windows (Se puede dar click en el recuadro donde dice **Python** para descargarlo y saltar hasta el paso 3)
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/4cc3f395-600f-42b6-b2a5-7cfefeea5160)
+<br> 2.B En esta pagina nos mostrara todas las versiones de Python (Para descargar deberemos dar clic en el instalador que corresponda a nuestro sistema operativo, si es de x32 o x64 bits, una vez descargado y pasar a el paso 3)
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/383a128c-360f-474d-b8c9-36ee1b9ca235)
+<br> 2.C Si le damos clic en una version especifica tendremos que bajar en la pagina para encontrar las descargas, seleccionaremos el adecuado para nuestro computador
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/e6439b92-bacd-4d4e-bfd4-0ffc2f9c8ce1)
+<br> 3. Abrimos el instalador, permitimos que realice cambios en el computador y seleccionamos los recuadros que están en la parte inferior y le damos clic a **Install Now** 
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/f6d5d5be-512c-4a19-8477-102913780347) <br>
+<br> 3.1 Esperamos a que se instale
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/99041942-e63f-42a4-9d12-13dec5e2d77f) <br>
+<br> 3.2 Le daremos clic a **Close** y se habrá completado la instalación de Java
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/5b3ca0ab-a30d-4313-9bfa-3fc511e3ff6b)
 
 ***
 
 ### Instalación de SublimeText
+1. Primero en nuestro navegador de preferencia buscamos Sublime Text y le damos clic al primer link (O utilizamos la siguiente URL: https://www.sublimetext.com/) 
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/9b188cc9-c11e-4f3e-a3c7-1413fdb94be0)
+<br> 2.1 En esta pagina tenemos 2 opciones. La primera dar un clic en **Download for Windows**(es mi caso) y si concuerda con nuestro sistema operativo le damos clic en descargar. La segunda opción es dar clic en **Download** y buscar nuestro sistema operativo
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/cf58ca05-bda4-46de-b568-8d7d3d13ca1c) <br>
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/3ead264c-38f7-4206-9e73-fc876b4ec791) <br>
+<br> 2.2 Al dar clic se nos empezara la descarga del instalador. 
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/af61147d-65ce-40f3-9d7a-34685d46ab90)
+<br> 3.1 Una vez finalizada la descarga abrimos el instalador y permitimos que realice cambios en el computador
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/447066eb-6051-4169-8981-28faaeb19116)
+<br> 3.2 Nos preguntara si queremos dejar la carpeta de instalación por defecto o queremos cambiarlo, y damos clic en **Next**
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/baffd98d-16d8-4005-a98c-7d8936a0f138) <br>
+<br> 3.3 Seleccionamos si se agrega al menú y damos clic en Next
+<br>  ![image](https://github.com/astalberto/Taller0001/assets/103367487/9789cf6f-8850-49f5-b47b-105d455560cc) <br>
+<br> 3.4 Seleccionamos **Install** y el proceso de instalación comenzara 
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/7df99869-0d73-4f9c-82ec-ca8b43ebd9f2) <br>
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/c559dd41-cefe-47f0-a1ec-5cd5b7af1e3c) <br>
+<br> 3.5 Damos clic en finalizar y habremos instalado Python 
+<br> ![image](https://github.com/astalberto/Taller0001/assets/103367487/78696c1b-8420-41d5-9c0d-368ea6c18498) <br>
+Llegado a este punto podremos empezar a programar en Python
+
+
+
+
+
+
+
+
+
+
+
+
+
+
